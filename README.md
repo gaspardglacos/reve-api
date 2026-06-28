@@ -204,10 +204,6 @@ reve api/
 - **Treat your API key like a password.** Anyone with it can spend your budget.
 - **Rotate the key** in the Reve console if you ever accidentally commit it, paste it in a chat, or push it to a public repo.
 
-## License
-
-Add a `LICENSE` file before publishing publicly. MIT is a common choice for small starter projects.
-
 ## Links
 
 - [Reve API documentation](https://api.reve.com/console/docs)
