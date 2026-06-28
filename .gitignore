@@ -1,0 +1,45 @@
+# ── Secrets ───────────────────────────────────────────────
+.env
+
+# ── Python ────────────────────────────────────────────────
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# ── Generated images ──────────────────────────────────────
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/**/*.png   # keep images inside docs/ if you ever add them
+
+# ── Claude Code ──────────────────────────────────────────
+.claude/
+
+# ── Playwright MCP browser cache ──────────────────────────
+.playwright-mcp/
+
+# ── Other dev tool caches ────────────────────────────────
+.mcp.json
+.cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── IDEs / editors ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS junk ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
